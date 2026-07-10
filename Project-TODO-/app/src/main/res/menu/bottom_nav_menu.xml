@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_today"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Сегодня"/>
+
+    <item
+        android:id="@+id/nav_weekly"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Планер"/>
+
+    <item
+        android:id="@+id/nav_calendar"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="Календарь"/>
+
+    <item
+        android:id="@+id/nav_folders"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Папки"/>
+
+</menu>
